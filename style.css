@@ -1,0 +1,121 @@
+.navbar-nav {
+  margin: auto;
+  justify-content: space-around;
+  width: 80%;
+}
+
+.col img {
+  height: 500px;
+  object-fit: cover;
+}
+
+.main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.btn-outline-dark {
+  border-radius: 50px;
+  padding: 12px 36px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  border-width: 2px;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-dark:hover {
+  background-color: #000;
+  color: #fff;
+  border-color: #000;
+}
+/* Yaha Se Maine Banaya hai */
+.potential-section {
+  margin-top: 50px;
+  background: linear-gradient(135deg, #8ff0e7, #e9fff6);
+  padding: 100px 0;
+}
+
+.potential-title {
+  font-size: 64px;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.potential-card {
+  background: transparent;
+}
+
+.potential-img {
+  width: 400px;
+  height: 440px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.btn-pill {
+  border-radius: 50px;
+  padding: 8px 26px;
+  font-size: 14px;
+}
+
+.brand-col {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 120px;
+}
+
+.brand-col img {
+  max-width: 180px;
+  max-height: 90px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.brand-col img:hover {
+  transform: scale(1.1);
+}
+.cta-section {
+  background: #111;
+}
+
+.footer {
+  background: #000;
+}
+
+.footer h6 {
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #e9fff6;
+}
+
+.footer ul li {
+  margin-bottom: 8px;
+  cursor: pointer;
+  color: #e9fff6;
+}
+
+.footer i {
+  color: #e9fff6;
+  font-size: 20px;
+  cursor: pointer;
+}
+.footer-text {
+  color: #e9fff6 !important;
+}
+@media (max-width: 768px) {
+  .potential-title {
+    font-size: 42px;
+  }
+
+  .potential-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .potential-card div {
+    text-align: center !important;
+  }
+}
